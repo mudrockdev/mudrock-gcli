@@ -1,0 +1,51 @@
+{
+  "name": "@mudrock/gcli",
+  "version": "1.0.0",
+  "description": "Node.js wrapper for grafana-cli - A powerful CLI tool for managing Grafana via API",
+  "keywords": [
+    "grafana",
+    "cli",
+    "executable",
+    "dashboard",
+    "management",
+    "sync",
+    "api",
+    "datasource",
+    "organization"
+  ],
+  "homepage": "https://github.com/monobilisim/grafana-cli#readme",
+  "bugs": {
+    "url": "https://github.com/monobilisim/grafana-cli/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monobilisim/grafana-cli.git"
+  },
+  "license": "GPL-3.0",
+  "author": "https://github.com/mudrockdev",
+  "type": "module",
+  "main": "gcli.js",
+  "bin": {
+    "gcli": "./gcli.js"
+  },
+  "scripts": {
+    "postinstall": "node gcli.js --version || echo 'Binary will be downloaded on first use'",
+    "test": "node gcli.js --help"
+  },
+  "engines": {
+    "node": ">=12.0.0",
+    "bun": ">=0.1.0"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "files": [
+    "gcli.js",
+    "LICENSE"
+  ]
+}
